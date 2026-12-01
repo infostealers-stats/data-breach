@@ -14,6 +14,7 @@ This repository is built for researchers, security teams, journalists, and devel
 | --- | --- | --- |
 | India, collection | 2026-12-08 | <a href="https://www.google.com/search?q=India%2C%20collection%202026-12-08%20data%20breach" target="_blank" rel="noopener noreferrer">India, collection</a> |
 | Decathlon - 137,535 breached accounts | 2026-11-29 | <a href="https://www.google.com/search?q=Decathlon%20-%20137%2C535%20breached%20accounts%202026-11-29%20data%20breach" target="_blank" rel="noopener noreferrer">Decathlon - 137,535 breached accounts</a> |
+| issstecali.gob.mx | 2026-11-25 | <a href="https://lunarcyber.com/breach-catalog/issstecali-gob-mx/" target="_blank" rel="noopener noreferrer">issstecali.gob.mx</a> |
 | stickers-folies.fr | 2026-11-25 | <a href="https://lunarcyber.com/breach-catalog/stickers-folies-fr/" target="_blank" rel="noopener noreferrer">stickers-folies.fr</a> |
 | alexandredeparis-store.com | 2026-11-25 | <a href="https://lunarcyber.com/breach-catalog/alexandredeparis-store-com/" target="_blank" rel="noopener noreferrer">alexandredeparis-store.com</a> |
 | maggu.ai | 2026-11-25 | <a href="https://lunarcyber.com/breach-catalog/maggu-ai/" target="_blank" rel="noopener noreferrer">maggu.ai</a> |
@@ -22,18 +23,16 @@ This repository is built for researchers, security teams, journalists, and devel
 | universducuir.com | 2026-11-23 | <a href="https://lunarcyber.com/breach-catalog/universducuir-com/" target="_blank" rel="noopener noreferrer">universducuir.com</a> |
 | lafabriquedecharpe.fr | 2026-11-23 | <a href="https://lunarcyber.com/breach-catalog/lafabriquedecharpe-fr/" target="_blank" rel="noopener noreferrer">lafabriquedecharpe.fr</a> |
 | haendlerbund.de | 2026-11-23 | <a href="https://lunarcyber.com/breach-catalog/haendlerbund-de/" target="_blank" rel="noopener noreferrer">haendlerbund.de</a> |
-| fondationdesfemmes.org | 2026-11-23 | <a href="https://lunarcyber.com/breach-catalog/fondationdesfemmes-org/" target="_blank" rel="noopener noreferrer">fondationdesfemmes.org</a> |
-| msu.edu | 2026-11-23 | <a href="https://lunarcyber.com/breach-catalog/msu-edu/" target="_blank" rel="noopener noreferrer">msu.edu</a> |
 | lapsa-lab.fr | 2026-11-22 | <a href="https://lunarcyber.com/breach-catalog/lapsa-lab-fr/" target="_blank" rel="noopener noreferrer">lapsa-lab.fr</a> |
-| decathlon.com | 2026-11-22 | <a href="https://lunarcyber.com/breach-catalog/decathlon-com/" target="_blank" rel="noopener noreferrer">decathlon.com</a> |
 | Lucid Motors | 2026-11-21 | <a href="https://www.google.com/search?q=Lucid%20Motors%202026-11-21%20data%20breach" target="_blank" rel="noopener noreferrer">Lucid Motors</a> |
 | Too Lost - 724,323 breached accounts | 2026-11-20 | <a href="https://www.google.com/search?q=Too%20Lost%20-%20724%2C323%20breached%20accounts%202026-11-20%20data%20breach" target="_blank" rel="noopener noreferrer">Too Lost - 724,323 breached accounts</a> |
 | Careers360 - 3,609,421 breached accounts | 2026-11-20 | <a href="https://www.google.com/search?q=Careers360%20-%203%2C609%2C421%20breached%20accounts%202026-11-20%20data%20breach" target="_blank" rel="noopener noreferrer">Careers360 - 3,609,421 breached accounts</a> |
 | FIFA (Fédération Internationale de Football Association) | 2026-11-20 | <a href="https://www.google.com/search?q=FIFA%20(F%C3%A9d%C3%A9ration%20Internationale%20de%20Football%20Association)%202026-11-20%20data%20breach" target="_blank" rel="noopener noreferrer">FIFA (Fédération Internationale de Football Association)</a> |
 | voensbyt.rf | 2026-11-19 | <a href="https://lunarcyber.com/breach-catalog/voensbyt-rf/" target="_blank" rel="noopener noreferrer">voensbyt.rf</a> |
+| nvidia.com | 2026-11-18 | <a href="https://lunarcyber.com/breach-catalog/nvidia-com/" target="_blank" rel="noopener noreferrer">nvidia.com</a> |
+| lucidmotors.com | 2026-11-17 | <a href="https://lunarcyber.com/breach-catalog/lucidmotors-com/" target="_blank" rel="noopener noreferrer">lucidmotors.com</a> |
 | paychex.com | 2026-11-17 | <a href="https://lunarcyber.com/breach-catalog/paychex-com/" target="_blank" rel="noopener noreferrer">paychex.com</a> |
 | amd.com | 2026-11-17 | <a href="https://lunarcyber.com/breach-catalog/amd-com/" target="_blank" rel="noopener noreferrer">amd.com</a> |
-| cigna.com | 2026-11-17 | <a href="https://lunarcyber.com/breach-catalog/cigna-com/" target="_blank" rel="noopener noreferrer">cigna.com</a> |
 | Henry Schein, Inc. | 2026-11-17 | <a href="https://www.google.com/search?q=Henry%20Schein%2C%20Inc.%202026-11-17%20data%20breach" target="_blank" rel="noopener noreferrer">Henry Schein, Inc.</a> |
 | Advanced Micro Devices, Inc. (AMD) | 2026-11-17 | <a href="https://www.google.com/search?q=Advanced%20Micro%20Devices%2C%20Inc.%20(AMD)%202026-11-17%20data%20breach" target="_blank" rel="noopener noreferrer">Advanced Micro Devices, Inc. (AMD)</a> |
 | PepsiCo | 2026-11-17 | <a href="https://www.google.com/search?q=PepsiCo%202026-11-17%20data%20breach" target="_blank" rel="noopener noreferrer">PepsiCo</a> |
@@ -64,6 +63,7 @@ This repository is built for researchers, security teams, journalists, and devel
 | Newcomer Cremations, Funerals &amp; Receptions | 2026-10-25 | <a href="https://www.google.com/search?q=Newcomer%20Cremations%2C%20Funerals%20%26amp%3B%20Receptions%202026-10-25%20data%20breach" target="_blank" rel="noopener noreferrer">Newcomer Cremations, Funerals &amp; Receptions</a> |
 | lodgingsystem.com | 2026-10-23 | <a href="https://lunarcyber.com/breach-catalog/lodgingsystem-com/" target="_blank" rel="noopener noreferrer">lodgingsystem.com</a> |
 | PWC | 2026-10-22 | <a href="https://www.google.com/search?q=PWC%202026-10-22%20data%20breach" target="_blank" rel="noopener noreferrer">PWC</a> |
+| pwc.com | 2026-10-21 | <a href="https://lunarcyber.com/breach-catalog/pwc-com/" target="_blank" rel="noopener noreferrer">pwc.com</a> |
 | lindauer-dornier.com | 2026-10-21 | <a href="https://lunarcyber.com/breach-catalog/lindauer-dornier-com/" target="_blank" rel="noopener noreferrer">lindauer-dornier.com</a> |
 | Hypertherm | 2026-10-21 | <a href="https://www.google.com/search?q=Hypertherm%202026-10-21%20data%20breach" target="_blank" rel="noopener noreferrer">Hypertherm</a> |
 | Assurance Retraite - 70,372 breached accounts | 2026-10-20 | <a href="https://www.google.com/search?q=Assurance%20Retraite%20-%2070%2C372%20breached%20accounts%202026-10-20%20data%20breach" target="_blank" rel="noopener noreferrer">Assurance Retraite - 70,372 breached accounts</a> |
@@ -77,6 +77,7 @@ This repository is built for researchers, security teams, journalists, and devel
 | lebonsiege | 2026-10-16 | <a href="https://www.google.com/search?q=lebonsiege%202026-10-16%20data%20breach" target="_blank" rel="noopener noreferrer">lebonsiege</a> |
 | Genesys | 2026-10-16 | <a href="https://www.google.com/search?q=Genesys%202026-10-16%20data%20breach" target="_blank" rel="noopener noreferrer">Genesys</a> |
 | Crunchbase - 559,908 breached accounts | 2026-10-14 | <a href="https://www.google.com/search?q=Crunchbase%20-%20559%2C908%20breached%20accounts%202026-10-14%20data%20breach" target="_blank" rel="noopener noreferrer">Crunchbase - 559,908 breached accounts</a> |
+| laerdal.csod.com | 2026-10-13 | <a href="https://lunarcyber.com/breach-catalog/laerdal-csod-com/" target="_blank" rel="noopener noreferrer">laerdal.csod.com</a> |
 | KVH | 2026-10-13 | <a href="https://www.google.com/search?q=KVH%202026-10-13%20data%20breach" target="_blank" rel="noopener noreferrer">KVH</a> |
 | Sharecare - 318,185 breached accounts | 2026-10-12 | <a href="https://www.google.com/search?q=Sharecare%20-%20318%2C185%20breached%20accounts%202026-10-12%20data%20breach" target="_blank" rel="noopener noreferrer">Sharecare - 318,185 breached accounts</a> |
 | Claire&#x27;s Inc. | 2026-10-12 | <a href="https://www.google.com/search?q=Claire%26%23x27%3Bs%20Inc.%202026-10-12%20data%20breach" target="_blank" rel="noopener noreferrer">Claire&#x27;s Inc.</a> |
@@ -93,6 +94,7 @@ This repository is built for researchers, security teams, journalists, and devel
 | Turn5 | 2026-10-05 | <a href="https://www.google.com/search?q=Turn5%202026-10-05%20data%20breach" target="_blank" rel="noopener noreferrer">Turn5</a> |
 | grundens.com | 2026-10-05 | <a href="https://www.google.com/search?q=grundens.com%202026-10-05%20data%20breach" target="_blank" rel="noopener noreferrer">grundens.com</a> |
 | States Industries | 2026-10-02 | <a href="https://www.google.com/search?q=States%20Industries%202026-10-02%20data%20breach" target="_blank" rel="noopener noreferrer">States Industries</a> |
+| admr.org | 2026-10-01 | <a href="https://lunarcyber.com/breach-catalog/admr-org/" target="_blank" rel="noopener noreferrer">admr.org</a> |
 | Graybar Electric Company, Inc. | 2026-10-01 | <a href="https://www.google.com/search?q=Graybar%20Electric%20Company%2C%20Inc.%202026-10-01%20data%20breach" target="_blank" rel="noopener noreferrer">Graybar Electric Company, Inc.</a> |
 | Medela - 423,947 breached accounts | 2026-09-30 | <a href="https://www.google.com/search?q=Medela%20-%20423%2C947%20breached%20accounts%202026-09-30%20data%20breach" target="_blank" rel="noopener noreferrer">Medela - 423,947 breached accounts</a> |
 | Le Centre National de l&#x27;Expertise Hospitalière (CNEH) | 2026-09-30 | <a href="https://www.google.com/search?q=Le%20Centre%20National%20de%20l%26%23x27%3BExpertise%20Hospitali%C3%A8re%20(CNEH)%202026-09-30%20data%20breach" target="_blank" rel="noopener noreferrer">Le Centre National de l&#x27;Expertise Hospitalière (CNEH)</a> |
@@ -756,7 +758,6 @@ This repository is built for researchers, security teams, journalists, and devel
 | Cutout.Pro | 2024-02-26 | <a href="https://www.google.com/search?q=Cutout.Pro%202024-02-26%20data%20breach" target="_blank" rel="noopener noreferrer">Cutout.Pro</a> |
 | Truist Bank | 2024-02-14 | <a href="https://www.google.com/search?q=Truist%20Bank%202024-02-14%20data%20breach" target="_blank" rel="noopener noreferrer">Truist Bank</a> |
 | Trello | 2024-01-16 | <a href="https://www.google.com/search?q=Trello%202024-01-16%20data%20breach" target="_blank" rel="noopener noreferrer">Trello</a> |
-| 365sports.ca | 2024-01-01 | <a href="https://lunarcyber.com/breach-catalog/365sports-ca/" target="_blank" rel="noopener noreferrer">365sports.ca</a> |
 | Instagram | 2024-01-01 | <a href="https://www.google.com/search?q=Instagram%202024-01-01%20data%20breach" target="_blank" rel="noopener noreferrer">Instagram</a> |
 | Dominican Republic Vaccinations | 2024-01-01 | <a href="https://www.google.com/search?q=Dominican%20Republic%20Vaccinations%202024-01-01%20data%20breach" target="_blank" rel="noopener noreferrer">Dominican Republic Vaccinations</a> |
 | abraham-hicks.com | 2024-01-01 | <a href="https://www.google.com/search?q=abraham-hicks.com%202024-01-01%20data%20breach" target="_blank" rel="noopener noreferrer">abraham-hicks.com</a> |
