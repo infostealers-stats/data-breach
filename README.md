@@ -12,6 +12,7 @@ This repository is built for researchers, security teams, journalists, and devel
 
 | Breach Name | Date | More info |
 | --- | --- | --- |
+| Fnatic - 269,727 breached accounts | 2026-12-12 | <a href="https://www.google.com/search?q=Fnatic%20-%20269%2C727%20breached%20accounts%202026-12-12%20data%20breach" target="_blank" rel="noopener noreferrer">Fnatic - 269,727 breached accounts</a> |
 | BreachForums (breached.st) - 330,428 breached accounts | 2026-12-10 | <a href="https://www.google.com/search?q=BreachForums%20(breached.st)%20-%20330%2C428%20breached%20accounts%202026-12-10%20data%20breach" target="_blank" rel="noopener noreferrer">BreachForums (breached.st) - 330,428 breached accounts</a> |
 | koku.sk | 2026-12-09 | <a href="https://lunarcyber.com/breach-catalog/koku-sk/" target="_blank" rel="noopener noreferrer">koku.sk</a> |
 | DoorDash (2026) - 273,905,108 breached accounts | 2026-12-07 | <a href="https://www.google.com/search?q=DoorDash%20(2026)%20-%20273%2C905%2C108%20breached%20accounts%202026-12-07%20data%20breach" target="_blank" rel="noopener noreferrer">DoorDash (2026) - 273,905,108 breached accounts</a> |
@@ -49,10 +50,10 @@ This repository is built for researchers, security teams, journalists, and devel
 | kissei-shoji.co.jp | 2026-10-13 | <a href="https://lunarcyber.com/breach-catalog/kissei-shoji-co-jp/" target="_blank" rel="noopener noreferrer">kissei-shoji.co.jp</a> |
 | Sharecare - 318,185 breached accounts | 2026-10-12 | <a href="https://www.google.com/search?q=Sharecare%20-%20318%2C185%20breached%20accounts%202026-10-12%20data%20breach" target="_blank" rel="noopener noreferrer">Sharecare - 318,185 breached accounts</a> |
 | Neogen - 435,963 breached accounts | 2026-10-09 | <a href="https://www.google.com/search?q=Neogen%20-%20435%2C963%20breached%20accounts%202026-10-09%20data%20breach" target="_blank" rel="noopener noreferrer">Neogen - 435,963 breached accounts</a> |
-| CyrusOne - 373,460 breached accounts | 2026-10-07 | <a href="https://www.google.com/search?q=CyrusOne%20-%20373%2C460%20breached%20accounts%202026-10-07%20data%20breach" target="_blank" rel="noopener noreferrer">CyrusOne - 373,460 breached accounts</a> |
 | fbi.gov | 2026-09-14 | <a href="https://lunarcyber.com/breach-catalog/fbi-gov/" target="_blank" rel="noopener noreferrer">fbi.gov</a> |
 | italyvacationspecialists.com | 2026-01-01 | <a href="https://lunarcyber.com/breach-catalog/italyvacationspecialists-com/" target="_blank" rel="noopener noreferrer">italyvacationspecialists.com</a> |
 | siap.jabarprov.go.id | 2026-01-01 | <a href="https://lunarcyber.com/breach-catalog/siap-jabarprov-go-id/" target="_blank" rel="noopener noreferrer">siap.jabarprov.go.id</a> |
+| Fnatic | Dec 2026 | <a href="https://www.google.com/search?q=Fnatic%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Fnatic</a> |
 | BreachForums (breached.st) | Dec 2026 | <a href="https://www.google.com/search?q=BreachForums%20(breached.st)%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">BreachForums (breached.st)</a> |
 | DoorDash (2026) | Oct 2026 | <a href="https://www.google.com/search?q=DoorDash%20(2026)%20Oct%202026%20data%20breach" target="_blank" rel="noopener noreferrer">DoorDash (2026)</a> |
 | LifeStance | Dec 2026 | <a href="https://www.google.com/search?q=LifeStance%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">LifeStance</a> |
