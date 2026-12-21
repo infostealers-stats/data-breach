@@ -12,47 +12,50 @@ This repository is built for researchers, security teams, journalists, and devel
 
 | Breach Name | Date | More info |
 | --- | --- | --- |
+| Nestlé - 1,048,287 breached accounts | 2026-12-20 | <a href="https://www.google.com/search?q=Nestl%C3%A9%20-%201%2C048%2C287%20breached%20accounts%202026-12-20%20data%20breach" target="_blank" rel="noopener noreferrer">Nestlé - 1,048,287 breached accounts</a> |
 | Fnatic - 269,727 breached accounts | 2026-12-12 | <a href="https://www.google.com/search?q=Fnatic%20-%20269%2C727%20breached%20accounts%202026-12-12%20data%20breach" target="_blank" rel="noopener noreferrer">Fnatic - 269,727 breached accounts</a> |
 | BreachForums (breached.st) - 330,428 breached accounts | 2026-12-10 | <a href="https://www.google.com/search?q=BreachForums%20(breached.st)%20-%20330%2C428%20breached%20accounts%202026-12-10%20data%20breach" target="_blank" rel="noopener noreferrer">BreachForums (breached.st) - 330,428 breached accounts</a> |
-| koku.sk | 2026-12-09 | <a href="https://lunarcyber.com/breach-catalog/koku-sk/" target="_blank" rel="noopener noreferrer">koku.sk</a> |
+| boohoo.com | 2026-12-09 | <a href="https://lunarcyber.com/breach-catalog/boohoo-com/" target="_blank" rel="noopener noreferrer">boohoo.com</a> |
+| komplett.no | 2026-12-09 | <a href="https://lunarcyber.com/breach-catalog/komplett-no/" target="_blank" rel="noopener noreferrer">komplett.no</a> |
+| bendermail.org | 2026-12-08 | <a href="https://lunarcyber.com/breach-catalog/bendermail-org/" target="_blank" rel="noopener noreferrer">bendermail.org</a> |
 | DoorDash (2026) - 273,905,108 breached accounts | 2026-12-07 | <a href="https://www.google.com/search?q=DoorDash%20(2026)%20-%20273%2C905%2C108%20breached%20accounts%202026-12-07%20data%20breach" target="_blank" rel="noopener noreferrer">DoorDash (2026) - 273,905,108 breached accounts</a> |
-| simulation-portage-salarial.fr | 2026-12-07 | <a href="https://lunarcyber.com/breach-catalog/simulation-portage-salarial-fr/" target="_blank" rel="noopener noreferrer">simulation-portage-salarial.fr</a> |
-| couleurtropiques.com | 2026-12-07 | <a href="https://lunarcyber.com/breach-catalog/couleurtropiques-com/" target="_blank" rel="noopener noreferrer">couleurtropiques.com</a> |
-| univ-brest.fr | 2026-12-07 | <a href="https://lunarcyber.com/breach-catalog/univ-brest-fr/" target="_blank" rel="noopener noreferrer">univ-brest.fr</a> |
-| ma-cave-a-vin.fr | 2026-12-06 | <a href="https://lunarcyber.com/breach-catalog/ma-cave-a-vin-fr/" target="_blank" rel="noopener noreferrer">ma-cave-a-vin.fr</a> |
-| lesproduitsnaturels.com | 2026-12-05 | <a href="https://lunarcyber.com/breach-catalog/lesproduitsnaturels-com/" target="_blank" rel="noopener noreferrer">lesproduitsnaturels.com</a> |
-| neroliane.eu | 2026-12-04 | <a href="https://lunarcyber.com/breach-catalog/neroliane-eu/" target="_blank" rel="noopener noreferrer">neroliane.eu</a> |
-| opaline-sante.fr | 2026-12-04 | <a href="https://lunarcyber.com/breach-catalog/opaline-sante-fr/" target="_blank" rel="noopener noreferrer">opaline-sante.fr</a> |
+| unjourunhomme.com | 2026-12-05 | <a href="https://lunarcyber.com/breach-catalog/unjourunhomme-com/" target="_blank" rel="noopener noreferrer">unjourunhomme.com</a> |
+| riverisland.com | 2026-12-04 | <a href="https://lunarcyber.com/breach-catalog/riverisland-com/" target="_blank" rel="noopener noreferrer">riverisland.com</a> |
+| specialty-hospital.com | 2026-12-04 | <a href="https://lunarcyber.com/breach-catalog/specialty-hospital-com/" target="_blank" rel="noopener noreferrer">specialty-hospital.com</a> |
+| libertymutual.com | 2026-12-04 | <a href="https://lunarcyber.com/breach-catalog/libertymutual-com/" target="_blank" rel="noopener noreferrer">libertymutual.com</a> |
+| uchicagomedicine.org | 2026-12-04 | <a href="https://lunarcyber.com/breach-catalog/uchicagomedicine-org/" target="_blank" rel="noopener noreferrer">uchicagomedicine.org</a> |
+| ochsner.org | 2026-12-04 | <a href="https://lunarcyber.com/breach-catalog/ochsner-org/" target="_blank" rel="noopener noreferrer">ochsner.org</a> |
+| urmc.rochester.edu | 2026-12-04 | <a href="https://lunarcyber.com/breach-catalog/urmc-rochester-edu/" target="_blank" rel="noopener noreferrer">urmc.rochester.edu</a> |
+| texasroadhouse.com | 2026-12-03 | <a href="https://lunarcyber.com/breach-catalog/texasroadhouse-com/" target="_blank" rel="noopener noreferrer">texasroadhouse.com</a> |
 | LifeStance - 1,683,676 breached accounts | 2026-12-02 | <a href="https://www.google.com/search?q=LifeStance%20-%201%2C683%2C676%20breached%20accounts%202026-12-02%20data%20breach" target="_blank" rel="noopener noreferrer">LifeStance - 1,683,676 breached accounts</a> |
 | BreachForums (2026) - 711,462 breached accounts | 2026-12-02 | <a href="https://www.google.com/search?q=BreachForums%20(2026)%20-%20711%2C462%20breached%20accounts%202026-12-02%20data%20breach" target="_blank" rel="noopener noreferrer">BreachForums (2026) - 711,462 breached accounts</a> |
 | ARTE - 576,724 breached accounts | 2026-12-02 | <a href="https://www.google.com/search?q=ARTE%20-%20576%2C724%20breached%20accounts%202026-12-02%20data%20breach" target="_blank" rel="noopener noreferrer">ARTE - 576,724 breached accounts</a> |
-| naoli-bijoux.fr | 2026-12-01 | <a href="https://lunarcyber.com/breach-catalog/naoli-bijoux-fr/" target="_blank" rel="noopener noreferrer">naoli-bijoux.fr</a> |
-| biotyfullbox.fr | 2026-12-01 | <a href="https://lunarcyber.com/breach-catalog/biotyfullbox-fr/" target="_blank" rel="noopener noreferrer">biotyfullbox.fr</a> |
+| lifestance.com | 2026-12-01 | <a href="https://lunarcyber.com/breach-catalog/lifestance-com/" target="_blank" rel="noopener noreferrer">lifestance.com</a> |
+| deavirtual.nou.edu.ng | 2026-12-01 | <a href="https://lunarcyber.com/breach-catalog/deavirtual-nou-edu-ng/" target="_blank" rel="noopener noreferrer">deavirtual.nou.edu.ng</a> |
+| walmart.com | 2026-11-30 | <a href="https://lunarcyber.com/breach-catalog/walmart-com/" target="_blank" rel="noopener noreferrer">walmart.com</a> |
+| dcsdev.org | 2026-11-30 | <a href="https://lunarcyber.com/breach-catalog/dcsdev-org/" target="_blank" rel="noopener noreferrer">dcsdev.org</a> |
 | Decathlon - 137,535 breached accounts | 2026-11-29 | <a href="https://www.google.com/search?q=Decathlon%20-%20137%2C535%20breached%20accounts%202026-11-29%20data%20breach" target="_blank" rel="noopener noreferrer">Decathlon - 137,535 breached accounts</a> |
-| colab.arobases.fr | 2026-11-29 | <a href="https://lunarcyber.com/breach-catalog/colab-arobases-fr/" target="_blank" rel="noopener noreferrer">colab.arobases.fr</a> |
-| creativ-sign.com | 2026-11-25 | <a href="https://lunarcyber.com/breach-catalog/creativ-sign-com/" target="_blank" rel="noopener noreferrer">creativ-sign.com</a> |
 | Bromcom - 355,051 breached accounts | 2026-11-23 | <a href="https://www.google.com/search?q=Bromcom%20-%20355%2C051%20breached%20accounts%202026-11-23%20data%20breach" target="_blank" rel="noopener noreferrer">Bromcom - 355,051 breached accounts</a> |
 | Too Lost - 724,323 breached accounts | 2026-11-20 | <a href="https://www.google.com/search?q=Too%20Lost%20-%20724%2C323%20breached%20accounts%202026-11-20%20data%20breach" target="_blank" rel="noopener noreferrer">Too Lost - 724,323 breached accounts</a> |
 | Careers360 - 3,609,421 breached accounts | 2026-11-20 | <a href="https://www.google.com/search?q=Careers360%20-%203%2C609%2C421%20breached%20accounts%202026-11-20%20data%20breach" target="_blank" rel="noopener noreferrer">Careers360 - 3,609,421 breached accounts</a> |
 | CastleRAT - 430,557 breached accounts | 2026-11-13 | <a href="https://www.google.com/search?q=CastleRAT%20-%20430%2C557%20breached%20accounts%202026-11-13%20data%20breach" target="_blank" rel="noopener noreferrer">CastleRAT - 430,557 breached accounts</a> |
-| sunnybrook.ca | 2026-11-12 | <a href="https://lunarcyber.com/breach-catalog/sunnybrook-ca/" target="_blank" rel="noopener noreferrer">sunnybrook.ca</a> |
+| carsem.com | 2026-11-13 | <a href="https://lunarcyber.com/breach-catalog/carsem-com/" target="_blank" rel="noopener noreferrer">carsem.com</a> |
 | YouHack - 7,160,849 breached accounts | 2026-11-11 | <a href="https://www.google.com/search?q=YouHack%20-%207%2C160%2C849%20breached%20accounts%202026-11-11%20data%20breach" target="_blank" rel="noopener noreferrer">YouHack - 7,160,849 breached accounts</a> |
 | СберСпасибо (SberSpasibo) - 3,288,711 breached accounts | 2026-11-11 | <a href="https://www.google.com/search?q=%D0%A1%D0%B1%D0%B5%D1%80%D0%A1%D0%BF%D0%B0%D1%81%D0%B8%D0%B1%D0%BE%20(SberSpasibo)%20-%203%2C288%2C711%20breached%20accounts%202026-11-11%20data%20breach" target="_blank" rel="noopener noreferrer">СберСпасибо (SberSpasibo) - 3,288,711 breached accounts</a> |
 | Harvard - 850,537 breached accounts | 2026-11-03 | <a href="https://www.google.com/search?q=Harvard%20-%20850%2C537%20breached%20accounts%202026-11-03%20data%20breach" target="_blank" rel="noopener noreferrer">Harvard - 850,537 breached accounts</a> |
-| doordash.com | 2026-11-01 | <a href="https://lunarcyber.com/breach-catalog/doordash-com/" target="_blank" rel="noopener noreferrer">doordash.com</a> |
-| motobins.co | 2026-11-01 | <a href="https://lunarcyber.com/breach-catalog/motobins-co/" target="_blank" rel="noopener noreferrer">motobins.co</a> |
+| antonoil.com | 2026-11-01 | <a href="https://lunarcyber.com/breach-catalog/antonoil-com/" target="_blank" rel="noopener noreferrer">antonoil.com</a> |
 | AfD - 345,439 breached accounts | 2026-10-27 | <a href="https://www.google.com/search?q=AfD%20-%20345%2C439%20breached%20accounts%202026-10-27%20data%20breach" target="_blank" rel="noopener noreferrer">AfD - 345,439 breached accounts</a> |
+| aytcomputers.com | 2026-10-25 | <a href="https://lunarcyber.com/breach-catalog/aytcomputers-com/" target="_blank" rel="noopener noreferrer">aytcomputers.com</a> |
 | Assurance Retraite - 70,372 breached accounts | 2026-10-20 | <a href="https://www.google.com/search?q=Assurance%20Retraite%20-%2070%2C372%20breached%20accounts%202026-10-20%20data%20breach" target="_blank" rel="noopener noreferrer">Assurance Retraite - 70,372 breached accounts</a> |
 | Gîtes de France - 117,574 breached accounts | 2026-10-18 | <a href="https://www.google.com/search?q=G%C3%AEtes%20de%20France%20-%20117%2C574%20breached%20accounts%202026-10-18%20data%20breach" target="_blank" rel="noopener noreferrer">Gîtes de France - 117,574 breached accounts</a> |
-| bend.co.jp | 2026-10-17 | <a href="https://lunarcyber.com/breach-catalog/bend-co-jp/" target="_blank" rel="noopener noreferrer">bend.co.jp</a> |
-| ibb.unesp.br | 2026-10-15 | <a href="https://lunarcyber.com/breach-catalog/ibb-unesp-br/" target="_blank" rel="noopener noreferrer">ibb.unesp.br</a> |
+| bazaarvoice.com | 2026-10-15 | <a href="https://lunarcyber.com/breach-catalog/bazaarvoice-com/" target="_blank" rel="noopener noreferrer">bazaarvoice.com</a> |
 | Crunchbase - 559,908 breached accounts | 2026-10-14 | <a href="https://www.google.com/search?q=Crunchbase%20-%20559%2C908%20breached%20accounts%202026-10-14%20data%20breach" target="_blank" rel="noopener noreferrer">Crunchbase - 559,908 breached accounts</a> |
-| kissei-shoji.co.jp | 2026-10-13 | <a href="https://lunarcyber.com/breach-catalog/kissei-shoji-co-jp/" target="_blank" rel="noopener noreferrer">kissei-shoji.co.jp</a> |
 | Sharecare - 318,185 breached accounts | 2026-10-12 | <a href="https://www.google.com/search?q=Sharecare%20-%20318%2C185%20breached%20accounts%202026-10-12%20data%20breach" target="_blank" rel="noopener noreferrer">Sharecare - 318,185 breached accounts</a> |
-| Neogen - 435,963 breached accounts | 2026-10-09 | <a href="https://www.google.com/search?q=Neogen%20-%20435%2C963%20breached%20accounts%202026-10-09%20data%20breach" target="_blank" rel="noopener noreferrer">Neogen - 435,963 breached accounts</a> |
-| fbi.gov | 2026-09-14 | <a href="https://lunarcyber.com/breach-catalog/fbi-gov/" target="_blank" rel="noopener noreferrer">fbi.gov</a> |
-| italyvacationspecialists.com | 2026-01-01 | <a href="https://lunarcyber.com/breach-catalog/italyvacationspecialists-com/" target="_blank" rel="noopener noreferrer">italyvacationspecialists.com</a> |
-| siap.jabarprov.go.id | 2026-01-01 | <a href="https://lunarcyber.com/breach-catalog/siap-jabarprov-go-id/" target="_blank" rel="noopener noreferrer">siap.jabarprov.go.id</a> |
+| oldtoons.world | 2026-10-10 | <a href="https://lunarcyber.com/breach-catalog/oldtoons-world/" target="_blank" rel="noopener noreferrer">oldtoons.world</a> |
+| zoominfo.com | 2026-07-01 | <a href="https://lunarcyber.com/breach-catalog/zoominfo-com/" target="_blank" rel="noopener noreferrer">zoominfo.com</a> |
+| ringcentral.com | 2026-07-01 | <a href="https://lunarcyber.com/breach-catalog/ringcentral-com/" target="_blank" rel="noopener noreferrer">ringcentral.com</a> |
+| servicestelecom.fr | 2026-04-10 | <a href="https://lunarcyber.com/breach-catalog/servicestelecom-fr/" target="_blank" rel="noopener noreferrer">servicestelecom.fr</a> |
+| Nestl&#xE9; | Dec 2026 | <a href="https://www.google.com/search?q=Nestl%26%23xE9%3B%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Nestl&#xE9;</a> |
 | Fnatic | Dec 2026 | <a href="https://www.google.com/search?q=Fnatic%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Fnatic</a> |
 | BreachForums (breached.st) | Dec 2026 | <a href="https://www.google.com/search?q=BreachForums%20(breached.st)%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">BreachForums (breached.st)</a> |
 | DoorDash (2026) | Oct 2026 | <a href="https://www.google.com/search?q=DoorDash%20(2026)%20Oct%202026%20data%20breach" target="_blank" rel="noopener noreferrer">DoorDash (2026)</a> |
@@ -155,7 +158,6 @@ This repository is built for researchers, security teams, journalists, and devel
 | Betterment | Jan 2026 | <a href="https://www.google.com/search?q=Betterment%20Jan%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Betterment</a> |
 | Panera Bread | Jan 2026 | <a href="https://www.google.com/search?q=Panera%20Bread%20Jan%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Panera Bread</a> |
 | Instagram | Jan 2026 | <a href="https://www.google.com/search?q=Instagram%20Jan%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Instagram</a> |
-| healthy.arkansas.gov | 2025-12-22 | <a href="https://lunarcyber.com/breach-catalog/healthy-arkansas-gov/" target="_blank" rel="noopener noreferrer">healthy.arkansas.gov</a> |
 | Harvard | Nov 2025 | <a href="https://www.google.com/search?q=Harvard%20Nov%202025%20data%20breach" target="_blank" rel="noopener noreferrer">Harvard</a> |
 | NIUS | Jul 2025 | <a href="https://www.google.com/search?q=NIUS%20Jul%202025%20data%20breach" target="_blank" rel="noopener noreferrer">NIUS</a> |
 | Suno | Nov 2025 | <a href="https://www.google.com/search?q=Suno%20Nov%202025%20data%20breach" target="_blank" rel="noopener noreferrer">Suno</a> |
@@ -219,8 +221,6 @@ This repository is built for researchers, security teams, journalists, and devel
 | Frame &amp; Optic | Jan 2025 | <a href="https://www.google.com/search?q=Frame%20%26amp%3B%20Optic%20Jan%202025%20data%20breach" target="_blank" rel="noopener noreferrer">Frame &amp; Optic</a> |
 | Stealer Logs, Jan 2025 | Jan 2025 | <a href="https://www.google.com/search?q=Stealer%20Logs%2C%20Jan%202025%20Jan%202025%20data%20breach" target="_blank" rel="noopener noreferrer">Stealer Logs, Jan 2025</a> |
 | Scholastic | Jan 2025 | <a href="https://www.google.com/search?q=Scholastic%20Jan%202025%20data%20breach" target="_blank" rel="noopener noreferrer">Scholastic</a> |
-| nerasolgh.com | 2024-08-01 | <a href="https://lunarcyber.com/breach-catalog/nerasolgh-com/" target="_blank" rel="noopener noreferrer">nerasolgh.com</a> |
-| opaxe.com | 2024-07-01 | <a href="https://lunarcyber.com/breach-catalog/opaxe-com/" target="_blank" rel="noopener noreferrer">opaxe.com</a> |
 | Assurance Retraite | Sep 2024 | <a href="https://www.google.com/search?q=Assurance%20Retraite%20Sep%202024%20data%20breach" target="_blank" rel="noopener noreferrer">Assurance Retraite</a> |
 | Burger King Russia | Aug 2024 | <a href="https://www.google.com/search?q=Burger%20King%20Russia%20Aug%202024%20data%20breach" target="_blank" rel="noopener noreferrer">Burger King Russia</a> |
 | Cultura | Sep 2024 | <a href="https://www.google.com/search?q=Cultura%20Sep%202024%20data%20breach" target="_blank" rel="noopener noreferrer">Cultura</a> |
@@ -308,7 +308,8 @@ This repository is built for researchers, security teams, journalists, and devel
 | Tangerine | Feb 2024 | <a href="https://www.google.com/search?q=Tangerine%20Feb%202024%20data%20breach" target="_blank" rel="noopener noreferrer">Tangerine</a> |
 | Spoutible | Jan 2024 | <a href="https://www.google.com/search?q=Spoutible%20Jan%202024%20data%20breach" target="_blank" rel="noopener noreferrer">Spoutible</a> |
 | Trello | Jan 2024 | <a href="https://www.google.com/search?q=Trello%20Jan%202024%20data%20breach" target="_blank" rel="noopener noreferrer">Trello</a> |
-| ehcg.fr | 2023-01-01 | <a href="https://lunarcyber.com/breach-catalog/ehcg-fr/" target="_blank" rel="noopener noreferrer">ehcg.fr</a> |
+| ace.co.il | 2023-11-01 | <a href="https://lunarcyber.com/breach-catalog/ace-co-il/" target="_blank" rel="noopener noreferrer">ace.co.il</a> |
+| editricelamandragora.it | 2023-02-02 | <a href="https://lunarcyber.com/breach-catalog/editricelamandragora-it/" target="_blank" rel="noopener noreferrer">editricelamandragora.it</a> |
 | &#x421;&#x431;&#x435;&#x440;&#x421;&#x43F;&#x430;&#x441;&#x438;&#x431;&#x43E; (SberSpasibo) | Mar 2023 | <a href="https://www.google.com/search?q=%26%23x421%3B%26%23x431%3B%26%23x435%3B%26%23x440%3B%26%23x421%3B%26%23x43F%3B%26%23x430%3B%26%23x441%3B%26%23x438%3B%26%23x431%3B%26%23x43E%3B%20(SberSpasibo)%20Mar%202023%20data%20breach" target="_blank" rel="noopener noreferrer">&#x421;&#x431;&#x435;&#x440;&#x421;&#x43F;&#x430;&#x441;&#x438;&#x431;&#x43E; (SberSpasibo)</a> |
 | Angel One | Apr 2023 | <a href="https://www.google.com/search?q=Angel%20One%20Apr%202023%20data%20breach" target="_blank" rel="noopener noreferrer">Angel One</a> |
 | F&#xE9;d&#xE9;ration Francaise de Rugby | Jul 2023 | <a href="https://www.google.com/search?q=F%26%23xE9%3Bd%26%23xE9%3Bration%20Francaise%20de%20Rugby%20Jul%202023%20data%20breach" target="_blank" rel="noopener noreferrer">F&#xE9;d&#xE9;ration Francaise de Rugby</a> |
@@ -1119,3 +1120,5 @@ This repository is built for researchers, security teams, journalists, and devel
 | MySpace | Jul 2008 | <a href="https://www.google.com/search?q=MySpace%20Jul%202008%20data%20breach" target="_blank" rel="noopener noreferrer">MySpace</a> |
 | Foxy Bingo | Apr 2008 | <a href="https://www.google.com/search?q=Foxy%20Bingo%20Apr%202008%20data%20breach" target="_blank" rel="noopener noreferrer">Foxy Bingo</a> |
 | gPotato | Jul 2007 | <a href="https://www.google.com/search?q=gPotato%20Jul%202007%20data%20breach" target="_blank" rel="noopener noreferrer">gPotato</a> |
+| benedictus.sk |  | <a href="https://www.google.com/search?q=benedictus.sk%20%20data%20breach" target="_blank" rel="noopener noreferrer">benedictus.sk</a> |
+| standardchartered.com |  | <a href="https://www.google.com/search?q=standardchartered.com%20%20data%20breach" target="_blank" rel="noopener noreferrer">standardchartered.com</a> |
