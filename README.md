@@ -12,6 +12,7 @@ This repository is built for researchers, security teams, journalists, and devel
 
 | Breach Name | Date | More info |
 | --- | --- | --- |
+| Stanley Black &amp; Decker - 4,571,203 breached accounts | 2026-12-23 | <a href="https://www.google.com/search?q=Stanley%20Black%20%26amp%3B%20Decker%20-%204%2C571%2C203%20breached%20accounts%202026-12-23%20data%20breach" target="_blank" rel="noopener noreferrer">Stanley Black &amp; Decker - 4,571,203 breached accounts</a> |
 | Nestlé - 1,048,287 breached accounts | 2026-12-20 | <a href="https://www.google.com/search?q=Nestl%C3%A9%20-%201%2C048%2C287%20breached%20accounts%202026-12-20%20data%20breach" target="_blank" rel="noopener noreferrer">Nestlé - 1,048,287 breached accounts</a> |
 | Fnatic - 269,727 breached accounts | 2026-12-12 | <a href="https://www.google.com/search?q=Fnatic%20-%20269%2C727%20breached%20accounts%202026-12-12%20data%20breach" target="_blank" rel="noopener noreferrer">Fnatic - 269,727 breached accounts</a> |
 | BreachForums (breached.st) - 330,428 breached accounts | 2026-12-10 | <a href="https://www.google.com/search?q=BreachForums%20(breached.st)%20-%20330%2C428%20breached%20accounts%202026-12-10%20data%20breach" target="_blank" rel="noopener noreferrer">BreachForums (breached.st) - 330,428 breached accounts</a> |
@@ -50,11 +51,11 @@ This repository is built for researchers, security teams, journalists, and devel
 | Gîtes de France - 117,574 breached accounts | 2026-10-18 | <a href="https://www.google.com/search?q=G%C3%AEtes%20de%20France%20-%20117%2C574%20breached%20accounts%202026-10-18%20data%20breach" target="_blank" rel="noopener noreferrer">Gîtes de France - 117,574 breached accounts</a> |
 | bazaarvoice.com | 2026-10-15 | <a href="https://lunarcyber.com/breach-catalog/bazaarvoice-com/" target="_blank" rel="noopener noreferrer">bazaarvoice.com</a> |
 | Crunchbase - 559,908 breached accounts | 2026-10-14 | <a href="https://www.google.com/search?q=Crunchbase%20-%20559%2C908%20breached%20accounts%202026-10-14%20data%20breach" target="_blank" rel="noopener noreferrer">Crunchbase - 559,908 breached accounts</a> |
-| Sharecare - 318,185 breached accounts | 2026-10-12 | <a href="https://www.google.com/search?q=Sharecare%20-%20318%2C185%20breached%20accounts%202026-10-12%20data%20breach" target="_blank" rel="noopener noreferrer">Sharecare - 318,185 breached accounts</a> |
 | oldtoons.world | 2026-10-10 | <a href="https://lunarcyber.com/breach-catalog/oldtoons-world/" target="_blank" rel="noopener noreferrer">oldtoons.world</a> |
 | zoominfo.com | 2026-07-01 | <a href="https://lunarcyber.com/breach-catalog/zoominfo-com/" target="_blank" rel="noopener noreferrer">zoominfo.com</a> |
 | ringcentral.com | 2026-07-01 | <a href="https://lunarcyber.com/breach-catalog/ringcentral-com/" target="_blank" rel="noopener noreferrer">ringcentral.com</a> |
 | servicestelecom.fr | 2026-04-10 | <a href="https://lunarcyber.com/breach-catalog/servicestelecom-fr/" target="_blank" rel="noopener noreferrer">servicestelecom.fr</a> |
+| Stanley Black &amp; Decker | Dec 2026 | <a href="https://www.google.com/search?q=Stanley%20Black%20%26amp%3B%20Decker%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Stanley Black &amp; Decker</a> |
 | Nestl&#xE9; | Dec 2026 | <a href="https://www.google.com/search?q=Nestl%26%23xE9%3B%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Nestl&#xE9;</a> |
 | Fnatic | Dec 2026 | <a href="https://www.google.com/search?q=Fnatic%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Fnatic</a> |
 | BreachForums (breached.st) | Dec 2026 | <a href="https://www.google.com/search?q=BreachForums%20(breached.st)%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">BreachForums (breached.st)</a> |
