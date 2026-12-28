@@ -15,10 +15,10 @@ This repository is built for researchers, security teams, journalists, and devel
 | CCIJP - 84,944 breached accounts | 2026-12-24 | <a href="https://www.google.com/search?q=CCIJP%20-%2084%2C944%20breached%20accounts%202026-12-24%20data%20breach" target="_blank" rel="noopener noreferrer">CCIJP - 84,944 breached accounts</a> |
 | Stanley Black &amp; Decker - 4,571,203 breached accounts | 2026-12-23 | <a href="https://www.google.com/search?q=Stanley%20Black%20%26amp%3B%20Decker%20-%204%2C571%2C203%20breached%20accounts%202026-12-23%20data%20breach" target="_blank" rel="noopener noreferrer">Stanley Black &amp; Decker - 4,571,203 breached accounts</a> |
 | Nestlé - 1,048,287 breached accounts | 2026-12-20 | <a href="https://www.google.com/search?q=Nestl%C3%A9%20-%201%2C048%2C287%20breached%20accounts%202026-12-20%20data%20breach" target="_blank" rel="noopener noreferrer">Nestlé - 1,048,287 breached accounts</a> |
+| challengediffusion.fr | 2026-12-19 | <a href="https://lunarcyber.com/breach-catalog/challengediffusion-fr/" target="_blank" rel="noopener noreferrer">challengediffusion.fr</a> |
 | Fnatic - 269,727 breached accounts | 2026-12-12 | <a href="https://www.google.com/search?q=Fnatic%20-%20269%2C727%20breached%20accounts%202026-12-12%20data%20breach" target="_blank" rel="noopener noreferrer">Fnatic - 269,727 breached accounts</a> |
 | BreachForums (breached.st) - 330,428 breached accounts | 2026-12-10 | <a href="https://www.google.com/search?q=BreachForums%20(breached.st)%20-%20330%2C428%20breached%20accounts%202026-12-10%20data%20breach" target="_blank" rel="noopener noreferrer">BreachForums (breached.st) - 330,428 breached accounts</a> |
 | boohoo.com | 2026-12-09 | <a href="https://lunarcyber.com/breach-catalog/boohoo-com/" target="_blank" rel="noopener noreferrer">boohoo.com</a> |
-| komplett.no | 2026-12-09 | <a href="https://lunarcyber.com/breach-catalog/komplett-no/" target="_blank" rel="noopener noreferrer">komplett.no</a> |
 | bendermail.org | 2026-12-08 | <a href="https://lunarcyber.com/breach-catalog/bendermail-org/" target="_blank" rel="noopener noreferrer">bendermail.org</a> |
 | DoorDash (2026) - 273,905,108 breached accounts | 2026-12-07 | <a href="https://www.google.com/search?q=DoorDash%20(2026)%20-%20273%2C905%2C108%20breached%20accounts%202026-12-07%20data%20breach" target="_blank" rel="noopener noreferrer">DoorDash (2026) - 273,905,108 breached accounts</a> |
 | unjourunhomme.com | 2026-12-05 | <a href="https://lunarcyber.com/breach-catalog/unjourunhomme-com/" target="_blank" rel="noopener noreferrer">unjourunhomme.com</a> |
@@ -1122,5 +1122,5 @@ This repository is built for researchers, security teams, journalists, and devel
 | MySpace | Jul 2008 | <a href="https://www.google.com/search?q=MySpace%20Jul%202008%20data%20breach" target="_blank" rel="noopener noreferrer">MySpace</a> |
 | Foxy Bingo | Apr 2008 | <a href="https://www.google.com/search?q=Foxy%20Bingo%20Apr%202008%20data%20breach" target="_blank" rel="noopener noreferrer">Foxy Bingo</a> |
 | gPotato | Jul 2007 | <a href="https://www.google.com/search?q=gPotato%20Jul%202007%20data%20breach" target="_blank" rel="noopener noreferrer">gPotato</a> |
+| komplett.no |  | <a href="https://www.google.com/search?q=komplett.no%20%20data%20breach" target="_blank" rel="noopener noreferrer">komplett.no</a> |
 | benedictus.sk |  | <a href="https://www.google.com/search?q=benedictus.sk%20%20data%20breach" target="_blank" rel="noopener noreferrer">benedictus.sk</a> |
-| standardchartered.com |  | <a href="https://www.google.com/search?q=standardchartered.com%20%20data%20breach" target="_blank" rel="noopener noreferrer">standardchartered.com</a> |
