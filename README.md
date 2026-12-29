@@ -12,14 +12,16 @@ This repository is built for researchers, security teams, journalists, and devel
 
 | Breach Name | Date | More info |
 | --- | --- | --- |
+| Leaked.cx - 327,296 breached accounts | 2026-12-28 | <a href="https://www.google.com/search?q=Leaked.cx%20-%20327%2C296%20breached%20accounts%202026-12-28%20data%20breach" target="_blank" rel="noopener noreferrer">Leaked.cx - 327,296 breached accounts</a> |
+| Mouvement Réformateur - 57,678 breached accounts | 2026-12-28 | <a href="https://www.google.com/search?q=Mouvement%20R%C3%A9formateur%20-%2057%2C678%20breached%20accounts%202026-12-28%20data%20breach" target="_blank" rel="noopener noreferrer">Mouvement Réformateur - 57,678 breached accounts</a> |
 | CCIJP - 84,944 breached accounts | 2026-12-24 | <a href="https://www.google.com/search?q=CCIJP%20-%2084%2C944%20breached%20accounts%202026-12-24%20data%20breach" target="_blank" rel="noopener noreferrer">CCIJP - 84,944 breached accounts</a> |
 | Stanley Black &amp; Decker - 4,571,203 breached accounts | 2026-12-23 | <a href="https://www.google.com/search?q=Stanley%20Black%20%26amp%3B%20Decker%20-%204%2C571%2C203%20breached%20accounts%202026-12-23%20data%20breach" target="_blank" rel="noopener noreferrer">Stanley Black &amp; Decker - 4,571,203 breached accounts</a> |
+| Belgium Consumer Database | 2026-12-23 | <a href="https://lunarcyber.com/breach-catalog/belgium-consumer-database/" target="_blank" rel="noopener noreferrer">Belgium Consumer Database</a> |
+| BitMax.io / AscendEX | 2026-12-23 | <a href="https://lunarcyber.com/breach-catalog/bitmax-io-ascendex/" target="_blank" rel="noopener noreferrer">BitMax.io / AscendEX</a> |
 | Nestlé - 1,048,287 breached accounts | 2026-12-20 | <a href="https://www.google.com/search?q=Nestl%C3%A9%20-%201%2C048%2C287%20breached%20accounts%202026-12-20%20data%20breach" target="_blank" rel="noopener noreferrer">Nestlé - 1,048,287 breached accounts</a> |
 | challengediffusion.fr | 2026-12-19 | <a href="https://lunarcyber.com/breach-catalog/challengediffusion-fr/" target="_blank" rel="noopener noreferrer">challengediffusion.fr</a> |
 | Fnatic - 269,727 breached accounts | 2026-12-12 | <a href="https://www.google.com/search?q=Fnatic%20-%20269%2C727%20breached%20accounts%202026-12-12%20data%20breach" target="_blank" rel="noopener noreferrer">Fnatic - 269,727 breached accounts</a> |
 | BreachForums (breached.st) - 330,428 breached accounts | 2026-12-10 | <a href="https://www.google.com/search?q=BreachForums%20(breached.st)%20-%20330%2C428%20breached%20accounts%202026-12-10%20data%20breach" target="_blank" rel="noopener noreferrer">BreachForums (breached.st) - 330,428 breached accounts</a> |
-| boohoo.com | 2026-12-09 | <a href="https://lunarcyber.com/breach-catalog/boohoo-com/" target="_blank" rel="noopener noreferrer">boohoo.com</a> |
-| bendermail.org | 2026-12-08 | <a href="https://lunarcyber.com/breach-catalog/bendermail-org/" target="_blank" rel="noopener noreferrer">bendermail.org</a> |
 | DoorDash (2026) - 273,905,108 breached accounts | 2026-12-07 | <a href="https://www.google.com/search?q=DoorDash%20(2026)%20-%20273%2C905%2C108%20breached%20accounts%202026-12-07%20data%20breach" target="_blank" rel="noopener noreferrer">DoorDash (2026) - 273,905,108 breached accounts</a> |
 | unjourunhomme.com | 2026-12-05 | <a href="https://lunarcyber.com/breach-catalog/unjourunhomme-com/" target="_blank" rel="noopener noreferrer">unjourunhomme.com</a> |
 | riverisland.com | 2026-12-04 | <a href="https://lunarcyber.com/breach-catalog/riverisland-com/" target="_blank" rel="noopener noreferrer">riverisland.com</a> |
@@ -48,13 +50,13 @@ This repository is built for researchers, security teams, journalists, and devel
 | antonoil.com | 2026-11-01 | <a href="https://lunarcyber.com/breach-catalog/antonoil-com/" target="_blank" rel="noopener noreferrer">antonoil.com</a> |
 | AfD - 345,439 breached accounts | 2026-10-27 | <a href="https://www.google.com/search?q=AfD%20-%20345%2C439%20breached%20accounts%202026-10-27%20data%20breach" target="_blank" rel="noopener noreferrer">AfD - 345,439 breached accounts</a> |
 | aytcomputers.com | 2026-10-25 | <a href="https://lunarcyber.com/breach-catalog/aytcomputers-com/" target="_blank" rel="noopener noreferrer">aytcomputers.com</a> |
-| Assurance Retraite - 70,372 breached accounts | 2026-10-20 | <a href="https://www.google.com/search?q=Assurance%20Retraite%20-%2070%2C372%20breached%20accounts%202026-10-20%20data%20breach" target="_blank" rel="noopener noreferrer">Assurance Retraite - 70,372 breached accounts</a> |
-| Gîtes de France - 117,574 breached accounts | 2026-10-18 | <a href="https://www.google.com/search?q=G%C3%AEtes%20de%20France%20-%20117%2C574%20breached%20accounts%202026-10-18%20data%20breach" target="_blank" rel="noopener noreferrer">Gîtes de France - 117,574 breached accounts</a> |
 | bazaarvoice.com | 2026-10-15 | <a href="https://lunarcyber.com/breach-catalog/bazaarvoice-com/" target="_blank" rel="noopener noreferrer">bazaarvoice.com</a> |
 | oldtoons.world | 2026-10-10 | <a href="https://lunarcyber.com/breach-catalog/oldtoons-world/" target="_blank" rel="noopener noreferrer">oldtoons.world</a> |
 | zoominfo.com | 2026-07-01 | <a href="https://lunarcyber.com/breach-catalog/zoominfo-com/" target="_blank" rel="noopener noreferrer">zoominfo.com</a> |
 | ringcentral.com | 2026-07-01 | <a href="https://lunarcyber.com/breach-catalog/ringcentral-com/" target="_blank" rel="noopener noreferrer">ringcentral.com</a> |
 | servicestelecom.fr | 2026-04-10 | <a href="https://lunarcyber.com/breach-catalog/servicestelecom-fr/" target="_blank" rel="noopener noreferrer">servicestelecom.fr</a> |
+| Leaked.cx | Dec 2026 | <a href="https://www.google.com/search?q=Leaked.cx%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Leaked.cx</a> |
+| Mouvement R&#xE9;formateur | Dec 2026 | <a href="https://www.google.com/search?q=Mouvement%20R%26%23xE9%3Bformateur%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Mouvement R&#xE9;formateur</a> |
 | CCIJP | Dec 2026 | <a href="https://www.google.com/search?q=CCIJP%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">CCIJP</a> |
 | Stanley Black &amp; Decker | Dec 2026 | <a href="https://www.google.com/search?q=Stanley%20Black%20%26amp%3B%20Decker%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Stanley Black &amp; Decker</a> |
 | Nestl&#xE9; | Dec 2026 | <a href="https://www.google.com/search?q=Nestl%26%23xE9%3B%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Nestl&#xE9;</a> |
@@ -1122,5 +1124,3 @@ This repository is built for researchers, security teams, journalists, and devel
 | MySpace | Jul 2008 | <a href="https://www.google.com/search?q=MySpace%20Jul%202008%20data%20breach" target="_blank" rel="noopener noreferrer">MySpace</a> |
 | Foxy Bingo | Apr 2008 | <a href="https://www.google.com/search?q=Foxy%20Bingo%20Apr%202008%20data%20breach" target="_blank" rel="noopener noreferrer">Foxy Bingo</a> |
 | gPotato | Jul 2007 | <a href="https://www.google.com/search?q=gPotato%20Jul%202007%20data%20breach" target="_blank" rel="noopener noreferrer">gPotato</a> |
-| komplett.no |  | <a href="https://www.google.com/search?q=komplett.no%20%20data%20breach" target="_blank" rel="noopener noreferrer">komplett.no</a> |
-| benedictus.sk |  | <a href="https://www.google.com/search?q=benedictus.sk%20%20data%20breach" target="_blank" rel="noopener noreferrer">benedictus.sk</a> |
