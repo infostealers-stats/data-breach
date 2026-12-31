@@ -12,6 +12,7 @@ This repository is built for researchers, security teams, journalists, and devel
 
 | Breach Name | Date | More info |
 | --- | --- | --- |
+| Vail Resorts - 8,945,406 breached accounts | 2026-12-30 | <a href="https://www.google.com/search?q=Vail%20Resorts%20-%208%2C945%2C406%20breached%20accounts%202026-12-30%20data%20breach" target="_blank" rel="noopener noreferrer">Vail Resorts - 8,945,406 breached accounts</a> |
 | Leaked.cx - 327,296 breached accounts | 2026-12-28 | <a href="https://www.google.com/search?q=Leaked.cx%20-%20327%2C296%20breached%20accounts%202026-12-28%20data%20breach" target="_blank" rel="noopener noreferrer">Leaked.cx - 327,296 breached accounts</a> |
 | Mouvement Réformateur - 57,678 breached accounts | 2026-12-28 | <a href="https://www.google.com/search?q=Mouvement%20R%C3%A9formateur%20-%2057%2C678%20breached%20accounts%202026-12-28%20data%20breach" target="_blank" rel="noopener noreferrer">Mouvement Réformateur - 57,678 breached accounts</a> |
 | zato.co.jp | 2026-12-26 | <a href="https://lunarcyber.com/breach-catalog/zato-co-jp/" target="_blank" rel="noopener noreferrer">zato.co.jp</a> |
@@ -55,7 +56,7 @@ This repository is built for researchers, security teams, journalists, and devel
 | YouHack - 7,160,849 breached accounts | 2026-11-11 | <a href="https://www.google.com/search?q=YouHack%20-%207%2C160%2C849%20breached%20accounts%202026-11-11%20data%20breach" target="_blank" rel="noopener noreferrer">YouHack - 7,160,849 breached accounts</a> |
 | СберСпасибо (SberSpasibo) - 3,288,711 breached accounts | 2026-11-11 | <a href="https://www.google.com/search?q=%D0%A1%D0%B1%D0%B5%D1%80%D0%A1%D0%BF%D0%B0%D1%81%D0%B8%D0%B1%D0%BE%20(SberSpasibo)%20-%203%2C288%2C711%20breached%20accounts%202026-11-11%20data%20breach" target="_blank" rel="noopener noreferrer">СберСпасибо (SberSpasibo) - 3,288,711 breached accounts</a> |
 | Harvard - 850,537 breached accounts | 2026-11-03 | <a href="https://www.google.com/search?q=Harvard%20-%20850%2C537%20breached%20accounts%202026-11-03%20data%20breach" target="_blank" rel="noopener noreferrer">Harvard - 850,537 breached accounts</a> |
-| AfD - 345,439 breached accounts | 2026-10-27 | <a href="https://www.google.com/search?q=AfD%20-%20345%2C439%20breached%20accounts%202026-10-27%20data%20breach" target="_blank" rel="noopener noreferrer">AfD - 345,439 breached accounts</a> |
+| Vail Resorts | Dec 2026 | <a href="https://www.google.com/search?q=Vail%20Resorts%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Vail Resorts</a> |
 | Leaked.cx | Dec 2026 | <a href="https://www.google.com/search?q=Leaked.cx%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Leaked.cx</a> |
 | Mouvement R&#xE9;formateur | Dec 2026 | <a href="https://www.google.com/search?q=Mouvement%20R%26%23xE9%3Bformateur%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">Mouvement R&#xE9;formateur</a> |
 | CCIJP | Dec 2026 | <a href="https://www.google.com/search?q=CCIJP%20Dec%202026%20data%20breach" target="_blank" rel="noopener noreferrer">CCIJP</a> |
